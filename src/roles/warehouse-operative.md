@@ -17,7 +17,7 @@ about: >-
   improvement.
 
 
-  **Equal Opportunities Statement**
+  #### **Equal Opportunities Statement**
 
 
   Premier Electrical Group is committed to equality of opportunity and to building a team that reflects the communities we serve. We welcome applications from all suitably qualified people, regardless of age, disability, gender reassignment, marriage or civil partnership, pregnancy or maternity, race, religion or belief, sex, or sexual orientation.
